@@ -1,0 +1,468 @@
+{
+  "_metadata": {
+    "description": "Connectivity corridors for Prosperity Diffusion visualization. PLACEHOLDER DATA — replace with empirically measured trade flows, submarine cable routes, and infrastructure data.",
+    "schema_version": "1.0",
+    "required_fields": ["id", "name", "source", "target", "type", "strength"]
+  },
+  "corridors": [
+    {
+      "id": "trans-atlantic-trade",
+      "name": "Trans-Atlantic Trade",
+      "source": "new-york",
+      "target": "london",
+      "type": "trade",
+      "strength": { "2025": 0.85, "2050": 0.88, "2075": 0.91, "2100": 0.93 },
+      "activationYear": 2025
+    },
+    {
+      "id": "asia-europe-maritime",
+      "name": "Asia-Europe Maritime",
+      "source": "shanghai",
+      "target": "rotterdam",
+      "type": "maritime",
+      "strength": { "2025": 0.88, "2050": 0.9, "2075": 0.92, "2100": 0.94 },
+      "activationYear": 2025
+    },
+    {
+      "id": "strait-suez-route",
+      "name": "Strait-Suez Route",
+      "source": "singapore",
+      "target": "rotterdam",
+      "type": "maritime",
+      "strength": { "2025": 0.9, "2050": 0.91, "2075": 0.93, "2100": 0.95 },
+      "activationYear": 2025
+    },
+    {
+      "id": "trans-pacific-tech",
+      "name": "Trans-Pacific Tech",
+      "source": "silicon-valley",
+      "target": "tokyo",
+      "type": "trade",
+      "strength": { "2025": 0.82, "2050": 0.86, "2075": 0.9, "2100": 0.92 },
+      "activationYear": 2025
+    },
+    {
+      "id": "trans-pacific-trade",
+      "name": "Trans-Pacific Trade",
+      "source": "silicon-valley",
+      "target": "shanghai",
+      "type": "trade",
+      "strength": { "2025": 0.85, "2050": 0.88, "2075": 0.91, "2100": 0.93 },
+      "activationYear": 2025
+    },
+    {
+      "id": "east-asian-maritime",
+      "name": "East Asian Maritime",
+      "source": "shanghai",
+      "target": "singapore",
+      "type": "maritime",
+      "strength": { "2025": 0.9, "2050": 0.92, "2075": 0.94, "2100": 0.96 },
+      "activationYear": 2025
+    },
+    {
+      "id": "indian-ocean-trade",
+      "name": "Indian Ocean Trade",
+      "source": "mumbai",
+      "target": "dubai",
+      "type": "maritime",
+      "strength": { "2025": 0.78, "2050": 0.82, "2075": 0.86, "2100": 0.9 },
+      "activationYear": 2025
+    },
+    {
+      "id": "middle-east-asia-maritime",
+      "name": "Middle East-Asia Maritime",
+      "source": "singapore",
+      "target": "dubai",
+      "type": "maritime",
+      "strength": { "2025": 0.85, "2050": 0.88, "2075": 0.91, "2100": 0.93 },
+      "activationYear": 2025
+    },
+    {
+      "id": "south-atlantic-trade",
+      "name": "South Atlantic Trade",
+      "source": "sao-paulo",
+      "target": "rotterdam",
+      "type": "maritime",
+      "strength": { "2025": 0.72, "2050": 0.76, "2075": 0.8, "2100": 0.84 },
+      "activationYear": 2025
+    },
+    {
+      "id": "east-china-sea",
+      "name": "East China Sea",
+      "source": "shanghai",
+      "target": "tokyo",
+      "type": "maritime",
+      "strength": { "2025": 0.82, "2050": 0.85, "2075": 0.88, "2100": 0.9 },
+      "activationYear": 2025
+    },
+    {
+      "id": "asia-pacific-maritime",
+      "name": "Asia-Pacific Maritime",
+      "source": "singapore",
+      "target": "sydney",
+      "type": "maritime",
+      "strength": { "2025": 0.75, "2050": 0.79, "2075": 0.83, "2100": 0.87 },
+      "activationYear": 2025
+    },
+    {
+      "id": "mercosur-trade",
+      "name": "Mercosur Trade",
+      "source": "buenos-aires",
+      "target": "sao-paulo",
+      "type": "trade",
+      "strength": { "2025": 0.68, "2050": 0.74, "2075": 0.8, "2100": 0.85 },
+      "activationYear": 2025
+    },
+    {
+      "id": "trans-atlantic-fiber",
+      "name": "Trans-Atlantic Fiber",
+      "source": "new-york",
+      "target": "london",
+      "type": "digital",
+      "strength": { "2025": 0.95, "2050": 0.96, "2075": 0.97, "2100": 0.98 },
+      "activationYear": 2025
+    },
+    {
+      "id": "asia-digital-backbone",
+      "name": "Asia Digital Backbone",
+      "source": "singapore",
+      "target": "tokyo",
+      "type": "digital",
+      "strength": { "2025": 0.88, "2050": 0.91, "2075": 0.94, "2100": 0.96 },
+      "activationYear": 2025
+    },
+    {
+      "id": "south-asia-digital",
+      "name": "South Asia Digital",
+      "source": "mumbai",
+      "target": "singapore",
+      "type": "digital",
+      "strength": { "2025": 0.8, "2050": 0.85, "2075": 0.9, "2100": 0.93 },
+      "activationYear": 2025
+    },
+    {
+      "id": "digital-silk",
+      "name": "Digital Silk",
+      "source": "dubai",
+      "target": "mumbai",
+      "type": "digital",
+      "strength": { "2025": 0.78, "2050": 0.83, "2075": 0.88, "2100": 0.91 },
+      "activationYear": 2025
+    },
+    {
+      "id": "europe-me-digital",
+      "name": "Europe-ME Digital",
+      "source": "london",
+      "target": "istanbul",
+      "type": "digital",
+      "strength": { "2025": 0.75, "2050": 0.8, "2075": 0.85, "2100": 0.88 },
+      "activationYear": 2025
+    },
+    {
+      "id": "pacific-fiber",
+      "name": "Pacific Fiber",
+      "source": "silicon-valley",
+      "target": "seoul",
+      "type": "digital",
+      "strength": { "2025": 0.85, "2050": 0.88, "2075": 0.91, "2100": 0.94 },
+      "activationYear": 2025
+    },
+    {
+      "id": "west-africa-submarine-cable",
+      "name": "West Africa Submarine Cable",
+      "source": "lagos",
+      "target": "london",
+      "type": "digital",
+      "strength": { "2025": 0.25, "2050": 0.55, "2075": 0.75, "2100": 0.88 },
+      "activationYear": 2028
+    },
+    {
+      "id": "east-africa-digital",
+      "name": "East Africa Digital",
+      "source": "nairobi",
+      "target": "mumbai",
+      "type": "digital",
+      "strength": { "2025": 0.2, "2050": 0.5, "2075": 0.72, "2100": 0.85 },
+      "activationYear": 2030
+    },
+    {
+      "id": "southeast-asia-digital",
+      "name": "Southeast Asia Digital",
+      "source": "jakarta",
+      "target": "singapore",
+      "type": "digital",
+      "strength": { "2025": 0.55, "2050": 0.72, "2075": 0.85, "2100": 0.92 },
+      "activationYear": 2025
+    },
+    {
+      "id": "delhi-mumbai-industrial-corridor",
+      "name": "Delhi-Mumbai Industrial Corridor",
+      "source": "delhi",
+      "target": "mumbai",
+      "type": "infrastructure",
+      "strength": { "2025": 0.45, "2050": 0.65, "2075": 0.8, "2100": 0.9 },
+      "activationYear": 2025
+    },
+    {
+      "id": "west-african-coastal-corridor",
+      "name": "West African Coastal Corridor",
+      "source": "lagos",
+      "target": "accra",
+      "type": "infrastructure",
+      "strength": { "2025": 0.2, "2050": 0.45, "2075": 0.65, "2100": 0.8 },
+      "activationYear": 2025
+    },
+    {
+      "id": "east-african-corridor",
+      "name": "East African Corridor",
+      "source": "nairobi",
+      "target": "dar-es-salaam",
+      "type": "infrastructure",
+      "strength": { "2025": 0.25, "2050": 0.5, "2075": 0.7, "2100": 0.85 },
+      "activationYear": 2025
+    },
+    {
+      "id": "nile-corridor",
+      "name": "Nile Corridor",
+      "source": "cairo",
+      "target": "addis-ababa",
+      "type": "infrastructure",
+      "strength": { "2025": 0.15, "2050": 0.4, "2075": 0.62, "2100": 0.78 },
+      "activationYear": 2030
+    },
+    {
+      "id": "middle-east-corridor",
+      "name": "Middle East Corridor",
+      "source": "istanbul",
+      "target": "dubai",
+      "type": "infrastructure",
+      "strength": { "2025": 0.65, "2050": 0.75, "2075": 0.84, "2100": 0.9 },
+      "activationYear": 2025
+    },
+    {
+      "id": "mexico-industrial",
+      "name": "Mexico Industrial",
+      "source": "mexico-city",
+      "target": "monterrey",
+      "type": "infrastructure",
+      "strength": { "2025": 0.72, "2050": 0.78, "2075": 0.84, "2100": 0.88 },
+      "activationYear": 2025
+    },
+    {
+      "id": "mekong-corridor",
+      "name": "Mekong Corridor",
+      "source": "bangkok",
+      "target": "ho-chi-minh-city",
+      "type": "infrastructure",
+      "strength": { "2025": 0.58, "2050": 0.7, "2075": 0.82, "2100": 0.9 },
+      "activationYear": 2025
+    },
+    {
+      "id": "china-coastal",
+      "name": "China Coastal",
+      "source": "shanghai",
+      "target": "shenzhen",
+      "type": "infrastructure",
+      "strength": { "2025": 0.92, "2050": 0.94, "2075": 0.96, "2100": 0.98 },
+      "activationYear": 2025
+    },
+    {
+      "id": "south-african-corridor",
+      "name": "South African Corridor",
+      "source": "johannesburg",
+      "target": "cape-town",
+      "type": "infrastructure",
+      "strength": { "2025": 0.55, "2050": 0.68, "2075": 0.8, "2100": 0.88 },
+      "activationYear": 2025
+    },
+    {
+      "id": "indian-northern-corridor",
+      "name": "Indian Northern Corridor",
+      "source": "kolkata",
+      "target": "delhi",
+      "type": "infrastructure",
+      "strength": { "2025": 0.35, "2050": 0.55, "2075": 0.72, "2100": 0.85 },
+      "activationYear": 2025
+    },
+    {
+      "id": "south-india-tech",
+      "name": "South India Tech",
+      "source": "chennai",
+      "target": "bangalore",
+      "type": "infrastructure",
+      "strength": { "2025": 0.6, "2050": 0.75, "2075": 0.86, "2100": 0.92 },
+      "activationYear": 2025
+    },
+    {
+      "id": "deccan-tech-corridor",
+      "name": "Deccan Tech Corridor",
+      "source": "hyderabad",
+      "target": "bangalore",
+      "type": "infrastructure",
+      "strength": { "2025": 0.58, "2050": 0.72, "2075": 0.84, "2100": 0.9 },
+      "activationYear": 2025
+    },
+    {
+      "id": "asean-maritime",
+      "name": "ASEAN Maritime",
+      "source": "jakarta",
+      "target": "manila",
+      "type": "infrastructure",
+      "strength": { "2025": 0.3, "2050": 0.55, "2075": 0.75, "2100": 0.88 },
+      "activationYear": 2030
+    },
+    {
+      "id": "gulf-of-guinea",
+      "name": "Gulf of Guinea",
+      "source": "abidjan",
+      "target": "lagos",
+      "type": "infrastructure",
+      "strength": { "2025": 0.25, "2050": 0.5, "2075": 0.7, "2100": 0.82 },
+      "activationYear": 2028
+    },
+    {
+      "id": "east-african-growth",
+      "name": "East African Growth",
+      "source": "addis-ababa",
+      "target": "nairobi",
+      "type": "infrastructure",
+      "strength": { "2025": 0.15, "2050": 0.42, "2075": 0.65, "2100": 0.8 },
+      "activationYear": 2032
+    },
+    {
+      "id": "pan-african-backbone",
+      "name": "Pan-African Backbone",
+      "source": "johannesburg",
+      "target": "lagos",
+      "type": "infrastructure",
+      "strength": { "2025": 0.2, "2050": 0.45, "2075": 0.68, "2100": 0.82 },
+      "activationYear": 2030
+    },
+    {
+      "id": "pacific-south-america",
+      "name": "Pacific South America",
+      "source": "lima",
+      "target": "santiago",
+      "type": "infrastructure",
+      "strength": { "2025": 0.4, "2050": 0.58, "2075": 0.75, "2100": 0.86 },
+      "activationYear": 2025
+    },
+    {
+      "id": "malaysia-singapore",
+      "name": "Malaysia-Singapore",
+      "source": "kuala-lumpur",
+      "target": "singapore",
+      "type": "infrastructure",
+      "strength": { "2025": 0.82, "2050": 0.86, "2075": 0.9, "2100": 0.93 },
+      "activationYear": 2025
+    },
+    {
+      "id": "asean-mainland",
+      "name": "ASEAN Mainland",
+      "source": "kuala-lumpur",
+      "target": "bangkok",
+      "type": "infrastructure",
+      "strength": { "2025": 0.68, "2050": 0.78, "2075": 0.86, "2100": 0.91 },
+      "activationYear": 2025
+    },
+    {
+      "id": "taiwan-strait-tech",
+      "name": "Taiwan-Strait Tech",
+      "source": "taipei",
+      "target": "shanghai",
+      "type": "trade",
+      "strength": { "2025": 0.65, "2050": 0.75, "2075": 0.84, "2100": 0.9 },
+      "activationYear": 2025
+    },
+    {
+      "id": "korean-japan-corridor",
+      "name": "Korean-Japan Corridor",
+      "source": "seoul",
+      "target": "tokyo",
+      "type": "maritime",
+      "strength": { "2025": 0.8, "2050": 0.84, "2075": 0.88, "2100": 0.91 },
+      "activationYear": 2025
+    },
+    {
+      "id": "australia-asia-maritime",
+      "name": "Australia-Asia Maritime",
+      "source": "sydney",
+      "target": "shanghai",
+      "type": "maritime",
+      "strength": { "2025": 0.72, "2050": 0.78, "2075": 0.84, "2100": 0.88 },
+      "activationYear": 2025
+    },
+    {
+      "id": "brazilian-corridor",
+      "name": "Brazilian Corridor",
+      "source": "rio-de-janeiro",
+      "target": "sao-paulo",
+      "type": "infrastructure",
+      "strength": { "2025": 0.75, "2050": 0.8, "2075": 0.85, "2100": 0.9 },
+      "activationYear": 2025
+    },
+    {
+      "id": "north-america-trade",
+      "name": "North America Trade",
+      "source": "new-york",
+      "target": "mexico-city",
+      "type": "trade",
+      "strength": { "2025": 0.7, "2050": 0.76, "2075": 0.82, "2100": 0.87 },
+      "activationYear": 2025
+    },
+    {
+      "id": "southern-cone",
+      "name": "Southern Cone",
+      "source": "santiago",
+      "target": "buenos-aires",
+      "type": "infrastructure",
+      "strength": { "2025": 0.55, "2050": 0.68, "2075": 0.8, "2100": 0.88 },
+      "activationYear": 2025
+    },
+    {
+      "id": "india-singapore-tech",
+      "name": "India-Singapore Tech",
+      "source": "bangalore",
+      "target": "singapore",
+      "type": "digital",
+      "strength": { "2025": 0.72, "2050": 0.82, "2075": 0.9, "2100": 0.94 },
+      "activationYear": 2025
+    },
+    {
+      "id": "europe-turkey-trade",
+      "name": "Europe-Turkey Trade",
+      "source": "rotterdam",
+      "target": "istanbul",
+      "type": "trade",
+      "strength": { "2025": 0.78, "2050": 0.82, "2075": 0.86, "2100": 0.9 },
+      "activationYear": 2025
+    },
+    {
+      "id": "east-asia-southeast-asia",
+      "name": "East Asia-Southeast Asia",
+      "source": "taipei",
+      "target": "singapore",
+      "type": "digital",
+      "strength": { "2025": 0.75, "2050": 0.82, "2075": 0.88, "2100": 0.92 },
+      "activationYear": 2025
+    },
+    {
+      "id": "nafta-tech-corridor",
+      "name": "NAFTA Tech Corridor",
+      "source": "mexico-city",
+      "target": "silicon-valley",
+      "type": "digital",
+      "strength": { "2025": 0.62, "2050": 0.75, "2075": 0.86, "2100": 0.92 },
+      "activationYear": 2025
+    },
+    {
+      "id": "north-sea-trade",
+      "name": "North Sea Trade",
+      "source": "london",
+      "target": "rotterdam",
+      "type": "maritime",
+      "strength": { "2025": 0.9, "2050": 0.92, "2075": 0.94, "2100": 0.95 },
+      "activationYear": 2025
+    }
+  ]
+}

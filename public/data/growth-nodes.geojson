@@ -1,0 +1,570 @@
+{
+  "type": "FeatureCollection",
+  "_metadata": {
+    "description": "Growth nodes for Prosperity Diffusion visualization. PLACEHOLDER DATA — replace with empirically calibrated values.",
+    "schema_version": "1.0",
+    "required_fields": ["id", "name", "type", "weight", "activationYear", "drivers", "region", "country"]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.0, 37.4] },
+      "properties": {
+        "id": "silicon-valley",
+        "name": "Silicon Valley",
+        "type": "tech_hub",
+        "weight": 0.95,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.85, "digital": 0.98, "trade": 0.75, "institutional": 0.90, "human_capital": 0.95 },
+        "region": "North America",
+        "country": "United States"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-74.0, 40.7] },
+      "properties": {
+        "id": "new-york",
+        "name": "New York",
+        "type": "financial_center",
+        "weight": 0.92,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.90, "digital": 0.92, "trade": 0.95, "institutional": 0.98, "human_capital": 0.92 },
+        "region": "North America",
+        "country": "United States"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.12, 51.51] },
+      "properties": {
+        "id": "london",
+        "name": "London",
+        "type": "financial_center",
+        "weight": 0.90,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.88, "digital": 0.90, "trade": 0.92, "institutional": 0.95, "human_capital": 0.90 },
+        "region": "Europe",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.69, 35.69] },
+      "properties": {
+        "id": "tokyo",
+        "name": "Tokyo",
+        "type": "tech_hub",
+        "weight": 0.88,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.92, "digital": 0.90, "trade": 0.85, "institutional": 0.88, "human_capital": 0.90 },
+        "region": "East Asia",
+        "country": "Japan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.47, 31.23] },
+      "properties": {
+        "id": "shanghai",
+        "name": "Shanghai",
+        "type": "manufacturing",
+        "weight": 0.87,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.95, "digital": 0.85, "trade": 0.95, "institutional": 0.75, "human_capital": 0.80 },
+        "region": "East Asia",
+        "country": "China"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [103.82, 1.35] },
+      "properties": {
+        "id": "singapore",
+        "name": "Singapore",
+        "type": "port_hub",
+        "weight": 0.85,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.98, "digital": 0.92, "trade": 0.98, "institutional": 0.95, "human_capital": 0.88 },
+        "region": "Southeast Asia",
+        "country": "Singapore"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [55.27, 25.20] },
+      "properties": {
+        "id": "dubai",
+        "name": "Dubai",
+        "type": "port_hub",
+        "weight": 0.78,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.95, "digital": 0.85, "trade": 0.95, "institutional": 0.80, "human_capital": 0.70 },
+        "region": "Middle East & North Africa",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-46.63, -23.55] },
+      "properties": {
+        "id": "sao-paulo",
+        "name": "São Paulo",
+        "type": "financial_center",
+        "weight": 0.72,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.75, "digital": 0.75, "trade": 0.80, "institutional": 0.70, "human_capital": 0.72 },
+        "region": "Latin America",
+        "country": "Brazil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [72.88, 19.08] },
+      "properties": {
+        "id": "mumbai",
+        "name": "Mumbai",
+        "type": "financial_center",
+        "weight": 0.75,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.70, "digital": 0.80, "trade": 0.85, "institutional": 0.75, "human_capital": 0.78 },
+        "region": "South Asia",
+        "country": "India"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.59, 12.97] },
+      "properties": {
+        "id": "bangalore",
+        "name": "Bangalore",
+        "type": "tech_hub",
+        "weight": 0.70,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.65, "digital": 0.92, "trade": 0.60, "institutional": 0.70, "human_capital": 0.90 },
+        "region": "South Asia",
+        "country": "India"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [126.98, 37.57] },
+      "properties": {
+        "id": "seoul",
+        "name": "Seoul",
+        "type": "tech_hub",
+        "weight": 0.85,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.92, "digital": 0.95, "trade": 0.80, "institutional": 0.85, "human_capital": 0.90 },
+        "region": "East Asia",
+        "country": "South Korea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [114.06, 22.54] },
+      "properties": {
+        "id": "shenzhen",
+        "name": "Shenzhen",
+        "type": "manufacturing",
+        "weight": 0.88,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.95, "digital": 0.92, "trade": 0.95, "institutional": 0.70, "human_capital": 0.85 },
+        "region": "East Asia",
+        "country": "China"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [4.48, 51.92] },
+      "properties": {
+        "id": "rotterdam",
+        "name": "Rotterdam",
+        "type": "port_hub",
+        "weight": 0.75,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.98, "digital": 0.75, "trade": 0.98, "institutional": 0.90, "human_capital": 0.75 },
+        "region": "Europe",
+        "country": "Netherlands"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [3.39, 6.52] },
+      "properties": {
+        "id": "lagos",
+        "name": "Lagos",
+        "type": "emerging_hub",
+        "weight": 0.40,
+        "activationYear": 2030,
+        "drivers": { "infrastructure": 0.35, "digital": 0.55, "trade": 0.50, "institutional": 0.40, "human_capital": 0.45 },
+        "region": "Sub-Saharan Africa",
+        "country": "Nigeria"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [36.82, -1.29] },
+      "properties": {
+        "id": "nairobi",
+        "name": "Nairobi",
+        "type": "emerging_hub",
+        "weight": 0.35,
+        "activationYear": 2032,
+        "drivers": { "infrastructure": 0.40, "digital": 0.65, "trade": 0.45, "institutional": 0.50, "human_capital": 0.55 },
+        "region": "Sub-Saharan Africa",
+        "country": "Kenya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-99.13, 19.43] },
+      "properties": {
+        "id": "mexico-city",
+        "name": "Mexico City",
+        "type": "manufacturing",
+        "weight": 0.60,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.70, "digital": 0.65, "trade": 0.75, "institutional": 0.60, "human_capital": 0.65 },
+        "region": "Latin America",
+        "country": "Mexico"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-100.31, 25.67] },
+      "properties": {
+        "id": "monterrey",
+        "name": "Monterrey",
+        "type": "manufacturing",
+        "weight": 0.55,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.75, "digital": 0.60, "trade": 0.80, "institutional": 0.65, "human_capital": 0.65 },
+        "region": "Latin America",
+        "country": "Mexico"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [31.24, 30.04] },
+      "properties": {
+        "id": "cairo",
+        "name": "Cairo",
+        "type": "emerging_hub",
+        "weight": 0.38,
+        "activationYear": 2030,
+        "drivers": { "infrastructure": 0.45, "digital": 0.50, "trade": 0.55, "institutional": 0.45, "human_capital": 0.55 },
+        "region": "Middle East & North Africa",
+        "country": "Egypt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.98, 41.01] },
+      "properties": {
+        "id": "istanbul",
+        "name": "Istanbul",
+        "type": "manufacturing",
+        "weight": 0.62,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.75, "digital": 0.65, "trade": 0.85, "institutional": 0.60, "human_capital": 0.65 },
+        "region": "Europe",
+        "country": "Turkey"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.21, 28.61] },
+      "properties": {
+        "id": "delhi",
+        "name": "Delhi",
+        "type": "emerging_hub",
+        "weight": 0.55,
+        "activationYear": 2027,
+        "drivers": { "infrastructure": 0.55, "digital": 0.70, "trade": 0.65, "institutional": 0.65, "human_capital": 0.70 },
+        "region": "South Asia",
+        "country": "India"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [106.85, -6.21] },
+      "properties": {
+        "id": "jakarta",
+        "name": "Jakarta",
+        "type": "emerging_hub",
+        "weight": 0.45,
+        "activationYear": 2028,
+        "drivers": { "infrastructure": 0.50, "digital": 0.60, "trade": 0.70, "institutional": 0.50, "human_capital": 0.55 },
+        "region": "Southeast Asia",
+        "country": "Indonesia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [106.63, 10.82] },
+      "properties": {
+        "id": "ho-chi-minh-city",
+        "name": "Ho Chi Minh City",
+        "type": "manufacturing",
+        "weight": 0.50,
+        "activationYear": 2027,
+        "drivers": { "infrastructure": 0.60, "digital": 0.55, "trade": 0.75, "institutional": 0.55, "human_capital": 0.60 },
+        "region": "Southeast Asia",
+        "country": "Vietnam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [101.69, 3.14] },
+      "properties": {
+        "id": "kuala-lumpur",
+        "name": "Kuala Lumpur",
+        "type": "emerging_hub",
+        "weight": 0.52,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.75, "digital": 0.70, "trade": 0.80, "institutional": 0.70, "human_capital": 0.65 },
+        "region": "Southeast Asia",
+        "country": "Malaysia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [100.50, 13.76] },
+      "properties": {
+        "id": "bangkok",
+        "name": "Bangkok",
+        "type": "manufacturing",
+        "weight": 0.55,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.70, "digital": 0.65, "trade": 0.80, "institutional": 0.60, "human_capital": 0.65 },
+        "region": "Southeast Asia",
+        "country": "Thailand"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.57, 25.03] },
+      "properties": {
+        "id": "taipei",
+        "name": "Taipei",
+        "type": "tech_hub",
+        "weight": 0.80,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.90, "digital": 0.95, "trade": 0.85, "institutional": 0.80, "human_capital": 0.88 },
+        "region": "East Asia",
+        "country": "Taiwan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [151.21, -33.87] },
+      "properties": {
+        "id": "sydney",
+        "name": "Sydney",
+        "type": "financial_center",
+        "weight": 0.68,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.85, "digital": 0.82, "trade": 0.80, "institutional": 0.88, "human_capital": 0.85 },
+        "region": "Oceania",
+        "country": "Australia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.05, -26.20] },
+      "properties": {
+        "id": "johannesburg",
+        "name": "Johannesburg",
+        "type": "financial_center",
+        "weight": 0.45,
+        "activationYear": 2028,
+        "drivers": { "infrastructure": 0.60, "digital": 0.65, "trade": 0.70, "institutional": 0.65, "human_capital": 0.65 },
+        "region": "Sub-Saharan Africa",
+        "country": "South Africa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [18.42, -33.93] },
+      "properties": {
+        "id": "cape-town",
+        "name": "Cape Town",
+        "type": "emerging_hub",
+        "weight": 0.35,
+        "activationYear": 2030,
+        "drivers": { "infrastructure": 0.55, "digital": 0.60, "trade": 0.60, "institutional": 0.60, "human_capital": 0.65 },
+        "region": "Sub-Saharan Africa",
+        "country": "South Africa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-58.38, -34.60] },
+      "properties": {
+        "id": "buenos-aires",
+        "name": "Buenos Aires",
+        "type": "financial_center",
+        "weight": 0.50,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.65, "digital": 0.65, "trade": 0.70, "institutional": 0.55, "human_capital": 0.72 },
+        "region": "Latin America",
+        "country": "Argentina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-70.67, -33.45] },
+      "properties": {
+        "id": "santiago",
+        "name": "Santiago",
+        "type": "emerging_hub",
+        "weight": 0.45,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.70, "digital": 0.70, "trade": 0.65, "institutional": 0.70, "human_capital": 0.68 },
+        "region": "Latin America",
+        "country": "Chile"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-77.04, -12.05] },
+      "properties": {
+        "id": "lima",
+        "name": "Lima",
+        "type": "emerging_hub",
+        "weight": 0.35,
+        "activationYear": 2030,
+        "drivers": { "infrastructure": 0.50, "digital": 0.55, "trade": 0.60, "institutional": 0.50, "human_capital": 0.55 },
+        "region": "Latin America",
+        "country": "Peru"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [38.75, 9.02] },
+      "properties": {
+        "id": "addis-ababa",
+        "name": "Addis Ababa",
+        "type": "emerging_hub",
+        "weight": 0.28,
+        "activationYear": 2035,
+        "drivers": { "infrastructure": 0.45, "digital": 0.45, "trade": 0.50, "institutional": 0.55, "human_capital": 0.50 },
+        "region": "Sub-Saharan Africa",
+        "country": "Ethiopia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [39.28, -6.79] },
+      "properties": {
+        "id": "dar-es-salaam",
+        "name": "Dar es Salaam",
+        "type": "emerging_hub",
+        "weight": 0.25,
+        "activationYear": 2035,
+        "drivers": { "infrastructure": 0.40, "digital": 0.45, "trade": 0.55, "institutional": 0.45, "human_capital": 0.45 },
+        "region": "Sub-Saharan Africa",
+        "country": "Tanzania"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.19, 5.56] },
+      "properties": {
+        "id": "accra",
+        "name": "Accra",
+        "type": "emerging_hub",
+        "weight": 0.32,
+        "activationYear": 2032,
+        "drivers": { "infrastructure": 0.45, "digital": 0.55, "trade": 0.50, "institutional": 0.50, "human_capital": 0.50 },
+        "region": "Sub-Saharan Africa",
+        "country": "Ghana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-4.01, 5.36] },
+      "properties": {
+        "id": "abidjan",
+        "name": "Abidjan",
+        "type": "emerging_hub",
+        "weight": 0.30,
+        "activationYear": 2033,
+        "drivers": { "infrastructure": 0.50, "digital": 0.45, "trade": 0.55, "institutional": 0.45, "human_capital": 0.45 },
+        "region": "Sub-Saharan Africa",
+        "country": "Côte d'Ivoire"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [120.98, 14.60] },
+      "properties": {
+        "id": "manila",
+        "name": "Manila",
+        "type": "emerging_hub",
+        "weight": 0.45,
+        "activationYear": 2028,
+        "drivers": { "infrastructure": 0.55, "digital": 0.60, "trade": 0.70, "institutional": 0.55, "human_capital": 0.65 },
+        "region": "Southeast Asia",
+        "country": "Philippines"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.47, 17.39] },
+      "properties": {
+        "id": "hyderabad",
+        "name": "Hyderabad",
+        "type": "tech_hub",
+        "weight": 0.55,
+        "activationYear": 2027,
+        "drivers": { "infrastructure": 0.60, "digital": 0.85, "trade": 0.55, "institutional": 0.65, "human_capital": 0.80 },
+        "region": "South Asia",
+        "country": "India"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [80.27, 13.08] },
+      "properties": {
+        "id": "chennai",
+        "name": "Chennai",
+        "type": "manufacturing",
+        "weight": 0.50,
+        "activationYear": 2027,
+        "drivers": { "infrastructure": 0.65, "digital": 0.70, "trade": 0.70, "institutional": 0.65, "human_capital": 0.72 },
+        "region": "South Asia",
+        "country": "India"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [88.36, 22.57] },
+      "properties": {
+        "id": "kolkata",
+        "name": "Kolkata",
+        "type": "emerging_hub",
+        "weight": 0.35,
+        "activationYear": 2030,
+        "drivers": { "infrastructure": 0.50, "digital": 0.55, "trade": 0.65, "institutional": 0.55, "human_capital": 0.65 },
+        "region": "South Asia",
+        "country": "India"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-43.17, -22.91] },
+      "properties": {
+        "id": "rio-de-janeiro",
+        "name": "Rio de Janeiro",
+        "type": "emerging_hub",
+        "weight": 0.48,
+        "activationYear": 2025,
+        "drivers": { "infrastructure": 0.65, "digital": 0.65, "trade": 0.70, "institutional": 0.55, "human_capital": 0.68 },
+        "region": "Latin America",
+        "country": "Brazil"
+      }
+    }
+  ]
+}

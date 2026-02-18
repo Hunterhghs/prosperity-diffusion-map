@@ -1,0 +1,19 @@
+{
+  "name": "prosperity-diffusion-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive world map visualizing prosperity diffusion and innovation-led poverty reduction (2025–2100)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "maplibre-gl": "^4.7.1",
+    "topojson-client": "^3.1.0"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  }
+}
